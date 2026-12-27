@@ -55,7 +55,7 @@ main{overflow:hidden;position:relative;height:100%}
 .scene>*{position:relative}
 .ecran{flex:1;min-height:0;max-width:100%;display:flex;justify-content:center}
 .ecran .cadre-tel{height:100%;aspect-ratio:9/16;max-width:100%;border:7px solid var(--nuit);border-radius:26px;overflow:hidden;background:var(--nuit);position:relative;box-shadow:0 12px 0 rgba(11,27,51,.22)}
-.ecran .cadre-tel.carre{aspect-ratio:4/5;height:auto;max-height:100%;width:min(100%,520px);align-self:center}
+.ecran .cadre-tel.large,.valider .scene.grand .cadre-tel.large{aspect-ratio:16/9;height:auto;width:100%;align-self:center}.ecran .cadre-tel.carre{aspect-ratio:4/5;height:auto;max-height:100%;width:min(100%,520px);align-self:center}
 .ecran video,.ecran img{width:100%;height:100%;object-fit:contain;display:block}
 .jouer{position:absolute;inset:0;display:grid;place-items:center;width:100%}
 .jouer i{width:76px;height:76px;border-radius:50%;background:var(--soleil);box-shadow:0 5px 0 var(--soleil2);display:grid;place-items:center}.jouer i::after{content:"";border:15px solid transparent;border-left:24px solid var(--nuit);margin-left:27px}
@@ -129,7 +129,9 @@ table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:600;col
 #avis{position:fixed;top:14px;left:50%;transform:translateX(-50%);z-index:9}#avis div{background:var(--nuit);color:#fff;font:400 18px Changa;padding:14px 22px 13px;border-radius:12px;box-shadow:0 5px 0 rgba(11,27,51,.3);margin-top:8px}#avis .r{background:var(--rouge)}
 .tampon{position:absolute!important;z-index:3;top:42%;left:50%;font:400 54px/1 Changa;padding:14px 26px 10px;border:7px solid;border-radius:14px;background:#fff;color:var(--herbe);animation:tampon .28s cubic-bezier(.2,1.6,.4,1) both}.tampon.refusee{color:var(--rouge)}.tampon.refaite{color:var(--soleil2)}
 @keyframes tampon{from{transform:translate(-50%,-50%) rotate(-3deg) scale(2.4);opacity:0}to{transform:translate(-50%,-50%) rotate(-9deg) scale(1)}}
-@media(max-width:1180px){.valider{grid-template-columns:118px minmax(260px,1fr) 352px}.deux{grid-template-columns:1fr}.cadre{grid-template-columns:184px 1fr}}
+#bandeau{position:absolute;left:206px;right:0;bottom:0;z-index:5;display:flex;align-items:center;gap:12px 20px;flex-wrap:wrap;background:var(--soleil);color:var(--nuit);padding:13px 34px 15px}#bandeau p{margin:0;flex:1 1 300px;max-width:none}
+.cadre{position:relative}.cadre:has(#bandeau) main{height:calc(100% - 68px)}.sup{display:inline-block;background:var(--nuit);color:var(--soleil);font-weight:600;padding:3px 9px 2px;border-radius:7px}
+@media(max-width:1180px){.valider{grid-template-columns:118px minmax(260px,1fr) 352px}.deux{grid-template-columns:1fr}.cadre{grid-template-columns:184px 1fr}#bandeau{left:184px}}
 @media(prefers-reduced-motion:reduce){*{animation-duration:.01ms!important;transition:none!important}}
 .b.vite{width:100%;margin-top:14px}.vite-aide{margin:8px 0 0}.pied .vite-aide+.b{margin-top:14px}
 .jauge .jl{display:flex;justify-content:space-between;align-items:baseline;gap:10px;margin-bottom:6px}.jauge b{font:400 18px/1 Changa;white-space:nowrap}.jb{height:10px;border-radius:5px;background:var(--ciel2);overflow:hidden}.jb i{display:block;height:100%;background:var(--herbe);border-radius:5px}.jv{margin-top:6px;font-weight:600}.nav .jv{color:#fff;font-weight:500}
@@ -141,6 +143,7 @@ table{border-collapse:collapse;width:100%}th{text-align:left;font-weight:600;col
 
 /* Téléphone : la scène en haut, la décision sous le pouce, les pages en bas */
 @media(max-width:760px){
+#bandeau{position:static;order:1;padding:calc(12px + env(safe-area-inset-top)) 16px 13px}.cadre:has(#bandeau) .zone{padding-top:20px}#bandeau .b{flex:1}.cadre:has(#bandeau) main{height:auto}
 body{font-size:16px}h1{font-size:28px}.petit,.leg,.nav .bas{font-size:14px}
 html,body,#app{height:100dvh}
 .cadre{display:flex;flex-direction:column-reverse}main{flex:1;min-height:0;height:auto}
