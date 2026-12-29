@@ -12,16 +12,18 @@ h1,h2{font-family:Changa,Outfit;font-weight:400;line-height:1.1}h1{font-size:36p
 <h1>Armada Studio et tes données</h1>
 <p>Armada Studio est une application personnelle. Elle prépare et programme les publications du jeu Armada, puis lit leurs résultats. Seul son auteur, Théo Fratia, l'utilise, avec sa propre chaîne YouTube.</p>
 <h2>Ce que l'application lit chez Google</h2>
-<p>Après ton accord, elle lit, sans pouvoir rien modifier ni publier avec cet accès :</p>
+<p>L'application utilise les services API YouTube. Après ton accord, elle lit, sans pouvoir rien modifier ni publier avec cet accès :</p>
 <ul><li>le nom de la chaîne et son nombre d'abonnés ;</li><li>les chiffres des vidéos : vues, durée regardée, moments où les gens partent, abonnés gagnés, partages et origine des vues.</li></ul>
 <p>Ces chiffres sont des totaux. Ils ne disent pas qui a regardé.</p>
 <h2>À quoi ça sert</h2>
-<p>Uniquement à comprendre ce qui marche et à améliorer les prochaines vidéos.</p>
+<p>À comprendre ce qui marche et à améliorer les prochaines vidéos. Le nombre d'abonnés peut aussi apparaître dans une vidéo publiée, comme dans « 1 abonné = 1 soldat ».</p>
 <h2>Où vont ces données</h2>
-<ul><li>La clé d'accès à Google reste dans le trousseau du Mac. Elle n'est envoyée qu'à Google.</li><li>Les chiffres sont gardés sur le Mac et dans l'espace en ligne privé de l'application, hébergé par Supabase et protégé par un mot de passe.</li><li>Claude, l'assistant d'Anthropic, reçoit les chiffres utiles pour préparer les vidéos suivantes.</li></ul>
-<p>Rien n'est vendu, ni utilisé pour de la publicité. L'utilisation des données reçues des API Google respecte les <a href="https://developers.google.com/terms/api-services-user-data-policy">règles de Google sur les données des utilisateurs</a>, y compris celles sur l'usage limité.</p>
+<ul><li>La clé d'accès à Google reste sur le Mac, chiffrée grâce à son trousseau. Elle n'est envoyée qu'à Google.</li><li>Les chiffres sont gardés sur le Mac, sur le téléphone relié et dans l'espace en ligne privé de l'application, hébergé par Supabase et protégé par un mot de passe.</li><li>Des machines de GitHub, réservées à l'application le temps d'une tâche, lisent ces chiffres pour créer et programmer les vidéos. GitHub en garde une copie de travail privée.</li><li>Claude, l'assistant d'Anthropic, reçoit les chiffres utiles pour préparer les vidéos suivantes.</li></ul>
+<p>Rien n'est vendu, ni utilisé pour cibler de la publicité. Les <a href="https://www.youtube.com/t/terms">conditions d'utilisation de YouTube</a> et les <a href="https://policies.google.com/privacy">règles de confidentialité de Google</a> s'appliquent aussi.</p>
+<h2>Les commentaires</h2>
+<p>Les commentaires reçus sous les publications n'arrivent pas par cet accès Google, mais par Buffer, avec le pseudo de leur auteur. Ils sont gardés aux mêmes endroits que les chiffres. Claude en lit le texte pour proposer une réponse. Pseudos et textes sont effacés de l'application après 30 jours.</p>
 <h2>Arrêter et effacer</h2>
-<p>Le bouton « Ne plus relier YouTube », dans les réglages, efface la clé et retire l'accès. Tu peux aussi le retirer depuis <a href="https://myaccount.google.com/permissions">ton compte Google</a>. Les chiffres déjà lus restent dans l'application jusqu'à leur suppression, à demander à l'auteur.</p>
+<p>Le bouton « Ne plus relier YouTube », dans les réglages, efface la clé et demande à Google de retirer l'accès. Tu peux le vérifier, ou le retirer toi-même, dans <a href="https://myaccount.google.com/permissions">ton compte Google</a>. Les chiffres déjà lus ne s'effacent pas tout seuls : demande leur suppression à l'auteur, qui le fait à la main.</p>
 <h2>Contact</h2>
 <p>Écris à Théo Fratia depuis <a href="https://theofratia.github.io/">son site</a>, bouton « Me contacter ».</p>
 <p class="doux">Mis à jour le 29 décembre 2026.</p>
